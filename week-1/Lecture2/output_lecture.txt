@@ -1,0 +1,1280 @@
+
+
+=== PAGE 1 ===
+2. Grundlagen der digitalen 
+Wertschöpfung -Transformation 
+zur Digital Economy
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+DigiBusI FS26
+Hans-Dieter Zimmermann 
+
+
+=== PAGE 2 ===
+Struktur
+Anwendungsbereiche im Digital Business
+Geschäftsmodelle und Unternehmensgründung 
+im Digital Business
+Digitale Transformation /
+Digitale Ökosysteme und Plattformen
+DigiBusI FS26
+2
+
+
+=== PAGE 3 ===
+Inhalte
+1.
+Ausgangslage und Grundlagen des Digital Business
+2.
+Die Digitale Transformation - Beispiele aus ausgewählten Branchen
+3.
+Grundlagen der digitalen Wertschöpfung: Transformation zur Digital Economy –
+Charakteristika der Digital Economy im Überblick
+DigiBusI FS26
+
+
+3
+
+
+=== PAGE 4 ===
+DigiBusI FS26
+Ziele 
+Analyse aktueller Entwicklungen im Digital Business
+… mit Hilfe eines Rahmenmodells zur Analyse der Entwicklungen in der Digital Economy
+Betrachtung der Entwicklungen der Digital Economy anhand von vier Dimensionen: 
+• Wertschöpfungsstrukturen
+• Wertschöpfungsprozesse
+• Produkte und Dienstleistungen
+• Infrastrukturen 
+4
+
+
+=== PAGE 5 ===
+DigiBusI FS26
+2. Transformation der Wertschöpfung im Digital Business
+Dimensionen der Digital Economy im Überblick
+2.1 Wertschöpfungsstrukturen
+2.2 Wertschöpfungsprozesse
+2.3 Produkte und Services
+2.4 Infrastrukturen 
+5
+
+
+=== PAGE 6 ===
+DigiBusI FS26
+Vier Dimensionen der Digitalen Transformation 
+➔Vier Dimensionen der Digital Economy
+Wertschöpfungs-
+Strukturen
+Wertschöpfungs-
+Prozesse
+Infrastrukturen
+Produkte &
+Services
+Mitarbeiter
+Kunden
+Partner
+Partner
+6
+
+
+=== PAGE 7 ===
+DigiBusI FS26
+Vier Dimensionen der Digitalen Transformation 
+Infrastruktur als Enabler
+• Die Infrastruktur (Netzwerke, Cloud-Technologien, (Markt-) Services) ist die Grundvoraussetzung für 
+alle anderen Dimensionen
+➢Die Entstehung neuer Wertschöpfungsstrukturen
+➢Die Vernetzung und Automatisierung der Wertschöpfungsprozesse
+➢Die Bereitstellung digitaler Produkte und Services
+Strukturen und Prozesse als Basis der Leistungserstellung
+• Die neuen Wertschöpfungsstrukturen und Wertschöpfungsprozesse ermöglichen die Erstellung 
+völlig neuer oder verbesserter Leistungen
+➢Der Wandel von der Wertschöpfungskette zum Netzwerk (Struktur) erlaubt eine innovative und neuartige Organisation der 
+Wertschöpfung (Prozess).
+➢Diese Flexibilität und Effizienz sind die Grundlage dafür, personalisierte Produkte und Services zu wettbewerbsfähigen 
+Preisen anbieten zu können.
+➢Die Datenerfassung, ein Kernbestandteil der digitalen Prozesse, macht Smart Products und Smart Services erst möglich.
+7
+
+
+=== PAGE 8 ===
+DigiBusI FS26
+Vier Dimensionen der Digitalen Transformation 
+Produkte als Schnittstelle und Datenquelle
+• Neue Produkte und Services spielen eine doppelte Rolle: 
+➢Sie sind das Ergebnis der digitalen Transformation 
+➢und gleichzeitig ihr Treibstoff
+➢Sie dienen als direkte Schnittstelle zur intensivierten Gestaltung der Beziehungen 
+➢Sie generieren kontinuierlich Daten, die in die Wertschöpfungsprozesse zurückfliessen
+Beziehungen als Optimierungsfaktor
+• Die Beziehungen zu Kunden, Partnern und Mitarbeitern sorgen für Agilität und Innovation:
+➢Kundenbeziehungen: Durch Echtzeit-Feedback und Interaktion (Beziehungen) werden die gesammelten 
+Daten interpretiert, um die Produkte und Services sowie die zugrundeliegenden Prozesse iterativ zu 
+verbessern
+➢Partnerbeziehungen: Die offene Kollaboration (Beziehungen) innerhalb der Wertschöpfungsnetzwerke 
+(Strukturen) ermöglicht es, dezentrales Wissen und Ressourcen effizient zu nutzen.
+8
+
+
+=== PAGE 9 ===
+2.1 Wertschöpfungs-
+strukturen
+Dis- und Re-Intermediation
+Hans-Dieter Zimmermann 
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 10 ===
+DigiBusI FS26
+Dimensionen der Digital Economy: Wertschöpfungsstrukturen
+Dis-Intermediation: 
+Dekonstruktion von traditionellen 
+Wertschöpfungsketten
+• Eliminierung von traditionellen Mittlern
+• Direktzugriff der Käufer auf die Hersteller
+Re-Intermediation: 
+Entwicklung neuer Wertschöpfungsketten/ 
+-systeme
+• Neue (Online-) Intermediäre ➔Cybermediaries
+z.B. Detailhandel, Reisebranche, Logistik, Finanzindustrie
+z.B. Marktveranstalter, Aggregatoren
+➢Basis: Generierung von Mehrwert
+Anbieter
+Kunde
+Mittler
+Anbieter
+Kunde
+Mittler
+Online Mittler
+10
+
+
+=== PAGE 11 ===
+DigiBusI FS26
+Dimensionen der Digital Economy: Wertschöpfungsstrukturen
+Dis- und Re-Intermediation
+Traditionelle 
+Wertschöpfungskette
+Dis-Intermediation
+Re-Intermediation
+Anbieter
+Kunde
+Mittler
+Anbieter
+Kunde
+Anbieter
+Kunde
+Online 
+Mittler
+11
+
+
+=== PAGE 12 ===
+DigiBusI FS26
+Dis-/ Re-Intermediation
+«disintermediation, which is the displacement or elimination of market 
+intermediaries, enabling trade with buyers and sellers without the middle person. 
+In its extreme form, suppliers and their customers are often linked directly 
+without any intermediaries. 
+Previous intermediary roles, sometimes called middle professions, of brokers, 
+agents, etc. between manufacturers and buyer/ consumer may be replaced by 
+an electronic market-maker or by value networks (e.g., common carriers, online 
+marketplaces), which, in turn, enable reintermediation»
+[Wigand, 2020]
+➔Dis-Intermediation
+➔Re-Intermediation
+12
+
+
+=== PAGE 13 ===
+DigiBusI FS26
+Dis-Intermediation - Beispiele
+• Reisebranche: 
+• Direktbuchungen von Flügen oder Hotels über Online-Plattformen statt über Reisebüros. 
+• Finanzbranche: 
+• Crowdfunding-Plattformen, die es Unternehmen ermöglichen, direkt Kapital von Investoren zu 
+erhalten. 
+• Detailhandel: 
+• Online-Shops von Herstellern, die Produkte direkt an Endkunden verkaufen.
+• Direktvertrieb von Herstellern über eigene Online-/Offline Kanäle.
+➢„Brands go Retail“ / „Direct to Comsumer“ 
+• Medien: 
+• Selbstveröffentlichung von Büchern und Musik über Online-Plattformen.
+13
+
+
+=== PAGE 14 ===
+DigiBusI FS26
+Re-Intermediation - Beispiele
+• Online-Handelsplattformen: 
+•
+Plattformen wie Galaxus, Ricardo oder Amazon fungieren als neue Intermediäre im Online-Handel.
+•
+Apps, die Essenslieferungen oder Fahrten vermitteln. 
+• Finanzdienstleistungen: 
+•
+Fintech-Unternehmen, die als digitale Intermediäre zwischen Kreditnehmern und Kreditgebern agieren.
+•
+Zahlungsdienstleister wie PayPal oder Stripe, die Transaktionen im E-Commerce erleichtern. 
+• Reisebranche: 
+•
+Online-Reiseportale wie Booking.com oder Expedia.
+• Content-Distribution: 
+•
+Streaming-Plattformen, wie Spotify oder Netflix.
+• Social-Media:
+•
+Soziale Netzwerke, die als neue Intermediäre im Bereich der Kommunikation und Informationsverbreitung 
+agieren.
+14
+
+
+=== PAGE 15 ===
+DigiBusI FS26
+Re-Intermediation: Beispiele für Finanz-Intermediäre 
+Intermediäre im Digital Payment
+• PayNet
+• Yellowbill
+• Datatrans
+• Saferpay
+15
+
+
+=== PAGE 16 ===
+DigiBusI FS26
+Re-Intermediation: Beispiele für Finanz-Intermediäre 
+Intermediäre im Hypothekengeschäft
+• Moneypark
+• Comparis
+• HypoPlus
+• Homegate
+• …
+Crowdfunding Plattformen (P2P lending)
+• 40+ Crowdfunding-Plattformen in der Schweiz 
+App Banking: Revolut, Zak, Neon, N26 
+16
+
+
+=== PAGE 17 ===
+2.1 Wertschöpfungs-
+strukturen
+Entstehende Wertschöpfungsnetze
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 18 ===
+DigiBusI FS26
+Dimensionen der Digital Economy: Wertschöpfungsstrukturen
+Zwei zentrale Entwicklungen:
+• Konzentration auf Kernkompetenzen
+• Trend zur Vernetzung
+➔‚Unbundling the corporation‘
+➔Modularisierung der Wirtschaft
+➔Outsourcing
+18
+
+
+=== PAGE 19 ===
+DigiBusI FS26
+Unbundling the Corporation →Rethinking the Corporation
+[Hagel/Singer, HBR, 1990]
+Build and manage facilities 
+for high-volume, repetitive 
+operational tasks
+19
+
+
+=== PAGE 20 ===
+Product Innovation
+Customer Relationship 
+Management
+Infrastructure 
+Management
+Economics
+• Economies of speed
+• Early market entry allows 
+for premium price and 
+large market share
+Culture
+• Employee centered
+• Coddling the creative 
+”stars”
+Competi-
+tion
+• Battle for talent
+• Low barriers to entry
+• Many small players thrive
+• Economies of scope
+• High cost of customer 
+acquisition makes it 
+imperative to gain large 
+shares of wallet
+• ”Customer comes first”
+• Highly service oriented
+• Battle for scope
+• Rapid consolidation
+• A few big players 
+dominate
+• Economies of scale
+• High fixed costs make 
+large columes essential 
+to achieving low unit 
+costs
+• Cost focused
+• Stress on 
+standardization, 
+predictability, efficiency
+• Battle for scale
+• Rapid consolidation
+• A few big players 
+dominate
+DigiBusI FS26
+Unbundling the Corporation –
+Drei ideale Strategien und ihre Implikationen
+[Hagel/Singer, HBR, 1990]
+20
+
+
+=== PAGE 21 ===
+DigiBusI FS26
+Un-/ Re-Bundling und die Konsequenzen:
+Wertschöpfungsnetzwerke als neues Strategieparadigma
+Veränderte Wertschöpfungsstrukturen ➔Entstehende Wertschöpfungsnetzwerke
+•
+Konzentration auf 
+Kernkompetenzen
+•
+Rollenverteilung
+•
+Leistungserstellung durch 
+Kooperation im 
+Wertschöpfungsnetz
+•
+Unterschiedliche Formen der 
+Koordination
+•
+Temporäre Wertschöpfungspfade
+•
+Bedürfnis-/ Kundenorientiert
+Wertschöpfungspfade
+21
+
+
+=== PAGE 22 ===
+DigiBusI FS26
+Wertschöpfungsnetzwerke als neues 
+Strategieparadigma: Der Kunde im Zentrum
+Wertschöpfungspfade
+Die Kundenbedürfnisse 
+definieren das 
+Wertschöpfungsnetz
+22
+
+
+=== PAGE 23 ===
+Integrierte Wert-
+schöpfungskette
+Dekonstruktion
+„Unbundling“
+„
+Wertschöpfungsnetzwerk
+DigiBusI FS26
+Wertschöpfungsnetzwerke als neues Strategieparadigma
+Die Wertschöpfungskette wird durch Wertschöpfungsnetzwerke ersetzt: 
+Unbundling und Rebundling
+Deconstruction und Reconfiguration
+23
+
+
+=== PAGE 24 ===
+DigiBusI FS26
+Von der Dis-/Re-Intermediation und dem Unbundling zur 
+vernetzen Wirtschaft 
+Wertschöpfungsstrukturen
+(1) Dis-/Re-Intermediation
+(2) Fokus auf
+Kernkompetenzen
+Outsourcing
+Partnerschaften
+Kundenorientierte, vernetzte 
+Wirtschaft:
+Netzwerke & Ökosysteme
+Cybermediaries
+XaaS
+IT, BPO
+Innovation
+…
+24
+
+
+=== PAGE 25 ===
+2.2 Wertschöpfungs-
+prozesse
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 26 ===
+DigiBusI FS26
+2. Transformation der Wertschöpfung im Digital Business
+2.3 Wertschöpfungsprozesse
+(1) Interaktive Wertschöpfung - Open Innovation: Lösungsdesign steht im Vordergrund
+(2) Interaktive Wertschöpfung - Mass Customization: Individualisierung/ Personalisierung 
+(3) Der veränderte Kaufprozess
+(4) Social Commerce
+(5) Neue Formen von Produktionsprozessen
+26
+
+
+=== PAGE 27 ===
+2.3 Wertschöpfungs-
+prozesse
+(1) Interaktive Wertschöpfung: 
+Open Innovation
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 28 ===
+DigiBusI FS26
+Wertschöpfungsprozesse – Interaktive Wertschöpfung
+• „Interaktive Wertschöpfung beschreibt einen Prozess der kooperativen  (und  
+freiwilligen) Zusammenarbeit zwischen Hersteller und Kunde (Nutzer) 
+zwischen den Extremen einer gänzlich hersteller- bzw.  gänzlich 
+kundendominierten Wertschöpfung. 
+• Die Zusammenarbeit kann sich sowohl auf operative Aktivitäten als auch auf 
+eine Produkt- und Prozessentwicklung beziehen. 
+• Der interaktive Wertschöpfungsprozess wird dabei entweder durch das 
+Unternehmen oder durch den Kunden initiiert.“
+• Zwei zentrale Ausprägungen der interaktiven Wertschöpfung:
+(1)
+Open Innovation
+(2)
+Mass Customization 
+Quelle: Reichwald, Piller: Interaktive Wertschöpfung, 2. Aufl. 2009
+28
+
+
+=== PAGE 29 ===
+DigiBusI FS26
+Das Modell der interaktiven Wertschöpfung
+Open Innovation
+• …bezeichnet die Öffnung des Innovations-
+prozesses von Organisationen und damit die 
+aktive strategische Nutzung der Aussenwelt 
+zur Vergrösserung des Innovationspotenzials. 
+• Das Open-Innovation-Konzept beschreibt die 
+zweckmässige Nutzung von in das 
+Unternehmen ein- und ausdringendem 
+Wissen, unter Anwendung interner und 
+externer Vermarktungswege, um Innovationen 
+zu generieren. 
+• Der Begriff „Open Innovation“ stammt 
+von Henry Chesbrough.
+„Das Modell der interaktiven Wertschöpfung“
+Quelle: Reichwald, Piller: Interaktive 
+Wertschöpfung, 2. Aufl. 2009
+29
+
+
+=== PAGE 30 ===
+DigiBusI FS26
+Open Innovation
+• Der Begriff beschreibt eine Strategie im Innovationsmanagement, die heute zur 
+Leitidee vieler Unternehmen wird. Statt sich nur auf die internen Fähigkeiten der 
+eigenen Forscher und Entwickler zu verlassen, werden externe Problemlöser in den 
+Innovationsprozess integriert. Open Innovation sieht den Innovationsprozess als 
+einen vielschichtigen offenen Such- und Lösungsprozess, der zwischen mehreren 
+Akteuren über die Unternehmensgrenzen hinweg abläuft.
+• Dies geschieht dabei nicht in Form klassischer Forschungs- und 
+Entwicklungskooperationen oder der Beauftragung von Ingenieurdienstleistern, 
+sondern durch einen offenen Aufruf an ein grosses, undefiniertes Netzwerk an 
+Akteuren, an einer Entwicklungsaufgabe mitzuwirken. Mit Open Innovation bezeichnen 
+wir so jene Aktivitäten der Interaktiven Wertschöpfung, die sich auf die 
+Entwicklung neuer Produkte für einen grösseren Abnehmerkreis oder neuer 
+Prozesse beziehen.
+30
+
+
+=== PAGE 31 ===
+DigiBusI FS26
+Open Innovation als ein neues Innovationsmodell
+31
+
+
+=== PAGE 32 ===
+DigiBusI FS26
+Open Innovation – Öffnung des Innovationsprozesses
+Quelle: openinnovators.de
+32
+
+
+=== PAGE 33 ===
+Open Innovation in der Wirtschaft - Beispiele
+DigiBusI FS26
+33
+
+
+=== PAGE 34 ===
+DigiBusI FS26
+Beispiel Migros: Aus Kundenideen werden Produkte
+• “Von Kunden entwickelt”
+• Nutzung der Plattformen migipedia.ch
+34
+
+
+=== PAGE 35 ===
+DigiBusI FS26
+35
+
+
+=== PAGE 36 ===
+DigiBusI FS26
+Beispiel Outsourcing: ‘Open Innovation‘
+Open Innovation Plattformen:
+www.ideaconnection.com/outsourcing
+Wazoku Crowd (formerly Innocentive): wazokucrowd.com
+36
+
+
+=== PAGE 37 ===
+2.3 Wertschöpfungs-
+prozesse
+(2) Interaktive Wertschöpfung: 
+Mass Customization
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 38 ===
+DigiBusI FS26
+Das Modell der interaktiven Wertschöpfung
+Mass Customization
+Mass Customization (auf Deutsch auch als 
+kundenindividuelle Massenproduktion) 
+bezeichnet die Verknüpfung von 
+Massenproduktion mit individuellen Produkten, 
+die nach Anforderungen des Kunden 
+hergestellt werden. 
+Vorteile der Massenproduktion wie 
+Skaleneffekte, Erfahrungskurvenvorteil und 
+Automatisierung bleiben dabei erhalten. 
+Mass Customization ist auch ein wesentliches 
+Ziel der Industrie 4.0.
+Das Wort selbst ist zusammengesetzt aus 
+mass production ‚Massenproduktion‘ und 
+customization ‚kundenindividuelle Anpassung‘.
+38
+
+
+=== PAGE 39 ===
+DigiBusI FS26
+„Der Kunde als Prosumer“ – Beispiele
+www.adidas.de/personalisable
+https://www.nike.com/ch/nike-by-you
+39
+
+
+=== PAGE 40 ===
+DigiBusI FS26
+Massenfertigung kundenindividueller Produkte 
+(Mass Customization)
+Die Fähigkeit, individuell zugeschnittene Produkte oder Dienstleistungen mithilfe von 
+Mitteln der Massenfertigung anzubieten.
+Weitere Beispiele:
+•
+Kalenderverlag: calvendo.de
+•
+Lebensmittel – Muesli: ch.mymuesli.com
+•
+Kleidung - Masshemden: www.bivolino.com, www.tailorjack.de
+•
+Schuhe- Laufschuhe von Nike: nike.com
+•
+Stofftiere: www.uupsis.de
+•
+T-Shirts: shirtinator.de
+•
+Sonnenbrillen: www.ray-ban.com
+•
+Drucksachen- Bücher: personalnovel.ch/ch
+•
+Indivdueller Adventskalender: www.adventskalender.de
+•
+Indivduelle Fotoprodukte, z.B. Fotobücher, Kalender, T-Shirts, Tassen, etc.: ifolor.ch, u.a.
+•
+…? 
+www.mass-customization.com/
+40
+
+
+=== PAGE 41 ===
+2.2 Wertschöpfungs-
+prozesse
+(3) Der veränderte Kaufprozess
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 42 ===
+DigiBusI FS26
+Der Kaufprozess im Offline- und E-Commerce
+www.kassenzone.de/2010/06/16/social-commerce-definition/
+42
+
+
+=== PAGE 43 ===
+DigiBusI FS26
+Der Online-Kaufprozess und Social Media
+www.kassenzone.de/2010/06/16/social-commerce-definition/
+43
+
+
+=== PAGE 44 ===
+DigiBusI FS26
+Veränderung des Kaufprozesses durch E-Commerce
+[Heinemann, 2019]
+44
+
+
+=== PAGE 45 ===
+DigiBusI FS26
+… der neue Kaufprozess: 
+Verschiebung und Entkopplung des gesamten Prozesses
+Rolle der Online-Medien:
+• (Detaillierte) Produktinformationen Online
+• (Vergleichs-) Tests
+• Produktbewertungen anderer Kunden
+• Preissuchmaschinen
+• Online Marktplätze
+• Social-Shopping-Dienste
+• Informationen über Akzeptanz und Beliebtheit der Produkte innerhalb der eigenen Peer 
+Group via Social Networks
+• Social Media zum einfachen und niederschwelligen Austausch
+45
+
+
+=== PAGE 46 ===
+2.2 Wertschöpfungs-
+prozesse
+(4) Social Commerce
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 47 ===
+DigiBusI FS26
+Social Commerce
+• Social Commerce ist die Verbindung von Social Media und E-Commerce: Online-
+Shopping findet direkt innerhalb von sozialen Netzwerken stattfindet.
+• Der Ort: Der gesamte Kaufprozess – vom Entdecken des Produkts bis zum Bezahlen 
+– findet auf Plattformen wie Instagram, TikTok, Facebook oder Pinterest statt.
+• Der Unterschied: Während man beim klassischen E-Commerce gezielt einen Online-
+Shop besucht, begegnen einem beim Social Commerce Produkte direkt im Feed oder 
+in Storys.
+• Das Erlebnis: Es ist interaktiv. Kaufentscheidungen werden durch Kommentare, Likes, 
+Influencer-Empfehlungen oder Live-Shopping-Events beeinflusst.
+• Die drei Kernmerkmale
+•
+In-App-Kauf: Man muss die App nicht verlassen, um eine Bestellung abzuschliessen.
+•
+Shoppable Content: Bilder und Videos sind mit direkten "Kaufen"-Buttons markiert.
+•
+Soziale Interaktion: Vertrauen entsteht durch Bewertungen und den Austausch mit der Community 
+statt nur durch Werbetexte.
+47
+
+
+=== PAGE 48 ===
+DigiBusI FS26
+Social Commerce 
+www.kassenzone.de/2010/06/16/social-commerce-definition/
+48
+
+
+=== PAGE 49 ===
+Forbes, 2022
+DigiBusI FS26
+49
+
+
+=== PAGE 50 ===
+2.2 Wertschöpfungs-
+prozesse
+(5) Neue Produktionsprozesse
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 51 ===
+DigiBusI FS26
+On-Demand Manufacturing
+On-Demand Manufacturing im Handel bezieht sich auf die Produktion von Waren, die erst nach 
+Auftragseingang gefertigt werden
+Vorteile im Digital Commerce/ Onlinehandel:
+• Personalisierung: Kunden können Produkte individuell gestalten, und der Händler lässt diese 
+direkt nach Bestellung anfertigen. Das ist besonders bei Mode, Möbeln und Elektronik populär.
+• Geringe Lagerkosten: Da keine grossen Bestände gelagert werden müssen, sparen Händler 
+Kosten und verringern das Risiko von überschüssigen Waren. 
+• Schnelle Reaktionsfähigkeit: Händler können flexibel auf Trends und Marktveränderungen 
+reagieren, da sie nicht an grosse Lagerbestände gebunden sind
+• Reduzierung von Überproduktion
+• Optimierung von Ressourceneinsatz
+➢“On-Demand Manufacturing wird den Handel grundlegend verändern“ (blog.carpathia.ch/2023)
+51
+
+
+=== PAGE 52 ===
+DigiBusI FS26
+On-Demand Manufacturing
+Zentrale Aspekte aus Sicht des Digital Business:
+• Datenanalyse
+• Automatisierung der Prozesse incl. Fertigung 
+• Effiziente Supply-Chain-Management-Systeme
+• Digitale Plattformen
+52
+
+
+=== PAGE 53 ===
+DigiBusI FS26
+Consumer-to-Manufacturer, C2M – Ausprägung des 
+On-Demand Manufacturing
+„C2M, kurz für Consumer-to-Manufacturer, wird vorwiegend für die neuartigen 
+Geschäftsmodelle aus dem asiatischen Raum verwendet, bei denen erst 
+aufgrund einer vorhandenen Nachfrage produziert wird. […]
+Hier ist der Prozess bemerkenswert, mit welchem zuerst die konkrete Nachfrage 
+aufgebaut wird, um dann innert nützlicher Frist grössere Mengen produzieren zu 
+lassen. Dabei geht es jedoch weniger um Individualität und Nachhaltigkeit, als um 
+einen garantierten Absatz der Produkte.»
+blog.carpathia.ch/2023 
+53
+
+
+=== PAGE 54 ===
+DigiBusI FS26
+Consumer-to-Manufacturer, C2M –
+Ausprägung des On-Demand Manufacturing
+blog.carpathia.ch/2023 
+54
+
+
+=== PAGE 55 ===
+DigiBusI FS26
+Consumer-to-Manufacturer, C2M
+➢Umkehrung des bisherigen Handelsmodells:
+•
+Einkäufer versuchen mit monatelangen Vorlaufzeiten, die Zukunft in Form von Trends und trendigen 
+Einzelartikeln vorherzusagen
+•
+Ergebnis: häufig zweistellige Überhänge am Ende einer Saison, die kostspielig verwertet werden und 
+zum Teil umweltschädlich im Müll landen
+➢C2M produziert in wenigen Wochen
+•
+Produktion bedient konkret vorhandene Nachfrage: 
+Social Commerce und Influencer-Marketing sind zentrale Bausteine
+•
+Es wird dabei oft in kleinen Mengen erst getestet, bevor grosse Mengen nachproduziert werden
+•
+Das C2M-Modell ist nachfragegesteuert, wobei der Konsument Produktionsprozesse auslöst
+•
+Das funktioniert in dieser Geschwindigkeit nur in rein digitalen Modellen:
+➢Echtzeit und der Verzicht auf Zwischenhändler sind zwei wesentliche Gründe für die grundsätzlich 
+höhere Effizienz des C2M-Modells
+55
+
+
+=== PAGE 56 ===
+DigiBusI FS26
+Consumer-to-Manufacturer, C2M –
+Beispiel Temu & Co
+Zentrale Bausteine des Geschäftsmodells 
+von Temu & Co (innen) greifen aktuelle 
+Herausforderungen des Einzelhandels 
+(aussen) auf
+deloitte.com, 2024 
+56
+
+
+=== PAGE 57 ===
+3.2 Wertschöpfungs-
+prozesse
+Fazit
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 58 ===
+DigiBusI FS26
+Dimensionen der Digital Economy: 
+Wertschöpfungsstrukturen und -prozesse
+Mögliches Szenario:
+• Entstehende Wertschöpfungsnetzwerke
+• Interaktive Wertschöpfung
+Hersteller
+Intermediäre
+Traditionell
+Heute/ 
+Morgen
+Intermediär
+ Lösungsdesign
+ Bedürfnis
+ ‘Produktion’
+58
+
+
+=== PAGE 59 ===
+DigiBusI FS26
+Dimensionen der Digital Economy
+Wertschöpfungsstrukturen und -prozesse
+(boozdigital.com, 2013)
+59
+
+
+=== PAGE 60 ===
+2.3 Produkte und 
+Services
+(1) Flexible (Re-) Konfiguration digitaler Produkte
+(2) Digitally charged products
+(3) Neue Services
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 61 ===
+DigiBusI FS26
+Vier Typen von Produkten
+(Schneider & Anderie, 2025)
+61
+
+
+=== PAGE 62 ===
+DigiBusI FS26
+Vier Typen von Produkten
+•
+Physische Produkte sind greifbare Güter, die in der realen Welt existieren und für ihre Kernfunktionalität oder 
+ihren Wert nicht auf digitale Komponenten angewiesen sind. Diese Produkte können aus einer Vielzahl von 
+Materialien hergestellt werden, beispielsweise aus Holz, Metall, Kunststoff, Stoff oder sogar Lebensmitteln.
+•
+Halbphysische Produkte konzentrieren sich in erster Linie auf einen physischen Gegenstand, werden jedoch 
+durch digitale Funktionen ergänzt. Ein mit einem regelmässig aktualisierten Navigationssystem ausgestattetes 
+Auto ist beispielsweise ein halbphysisches Produkt. Das Auto bleibt das Hauptprodukt, integriert jedoch digitale 
+Technologie, um die Benutzererfahrung und Funktionalität zu verbessern.
+•
+Halbdigitale Produkte sind solche, die zwar in erster Linie digital sind, aber mit einem physischen Element 
+verbunden sind. Ein klassisches Beispiel ist eine Musik-CD: Der Hauptwert ist die auf der Disc gespeicherte 
+Musik (digitaler Inhalt), aber für die Wiedergabe ist das physische Medium einer CD erforderlich. Diese 
+Kategorie verbindet physische Präsenz mit digitaler Nützlichkeit und verleiht digitalen Daten einen greifbaren 
+Aspekt.
+•
+Reine digitale Produkte wie MP3-Dateien oder virtuelle Spielgegenstände existieren ausschliesslich in digitaler 
+Form ohne physische Komponente. Ihr Wert liegt in ihrem Inhalt und der Bequemlichkeit des sofortigen Zugriffs. 
+Sie sind leicht reproduzierbar und im Gegensatz zu physischen Produkten unterliegen sie keinem 
+Qualitätsverlust, sodass sie in Bezug auf ihre Qualität immer „neu” bleiben. Diese Beständigkeit und einfache 
+Verbreitung ermöglichen eine weitreichende gemeinsame Nutzung und potenziell geringere Kosten.
+(Schneider & Anderie, 2025)
+62
+
+
+=== PAGE 63 ===
+DigiBusI FS26
+Transformation von physischen zu digitalen Produkten
+• Der Übergang von physischen zu digitalen Produkten ist in vielen Branchen offensichtlich
+• Dieser Wandel stellt einen wachsenden Trend dar, bei dem traditionelle Produkte durch digitale 
+Alternativen ergänzt oder ersetzt werden →digital charged products
+• Digitale Alternativen bieten mehr Komfort und aktualisierte Funktionen.
+•
+Herausforderungen digitaler Produkte sind:
+•
+Urheberrechte
+•
+Rasanter technologischer Wandel, der Produktlebenszyklen verkürzen kann
+• Digitale Produkte sind ein zentraler Bestandteil des modernen Handels.
+• Der Wandel verwischt die Grenzen zwischen physischer und digitaler Welt und prägt das 
+Verbraucherverhalten.
+• Oft werden überwiegend physische Produkte zu semi-physischen Produkten, um zusätzlichen 
+Mehrwert neben dem eigentlichen Produkt zu generieren.
+63
+
+
+=== PAGE 64 ===
+2.3 Produkte und 
+Services
+(1) Flexible (Re-) Konfiguration 
+digitaler Produkte
+
+
+=== PAGE 65 ===
+DigiBusI FS26
+Flexible (Re-) Konfiguration digitaler Produkte
+• Dekomposition traditioneller Informationsprodukte: 
+➢Auflösung von Content - Context - Infrastructure
+➢Trennung der Information 
+−Vom Kontext
+−vom physischen Träger
+• z.B.:  Musik, Filme, Printmedien (wie Zeitungen), Nachrichten, Banking
+➢Flexible (Re-) Konfiguration einzelner Inhalte 
+• z.B. Individuelle Nachrichten, individuelle Playlist, das individualisierte Buch, Kleinanzeigen 
+aus unterschiedlichen Quellen
+65
+
+
+=== PAGE 66 ===
+DigiBusI FS26
+Flexible (Re-) Konfiguration digitaler Produkte
+Disaggregation von Content – Context – Infrastructure
+„In the marketspace … content, context, and infrastructure can be disaggregated 
+to create new ways of adding value, lowering costs, forging relationships with 
+non-traditional partners and rethinking ‚ownership‘ issues.“
+[Rayport/Sviokla 1994]
+66
+
+
+=== PAGE 67 ===
+DigiBusI FS26
+Flexible (Re-) Konfiguration digitaler Produkte
+67
+
+
+=== PAGE 68 ===
+2.3 Produkte und 
+Services
+(2) Erweiterung physischer 
+Produkte mit digitalen Funktionen
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 69 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+Digitally charged products beschreibt die Idee, 
+einen physikalischen Gegenstand an das Internet anzubinden und dadurch 
+einen Mehrwert in Form eines digitalen Services zu generieren 
+Hierdurch wird es möglich, den bisherigen, lokal erlebbaren Nutzen eines 
+Dinges um einen neuen, digitalen zu erweitern
+➢Grundlage: Internet of Things (IoT)
+➢Von der Barbiepuppe über das TV-Gerät bis 
+zum Schnellkochtopf
+Prospekt galaxus.ch, Jan. 2016
+69
+
+
+=== PAGE 70 ===
+DigiBusI FS26
+Digitally Charged Products: Die Produkt-Service-Logik des IoT
+[Fleisch et al., 2016]
+70
+
+
+=== PAGE 71 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+iKettle Original – 
+Smart Kettle with Wi-Fi & Voice Activated
+Smarter Coffee - Smart Coffee Maker with 
+WiFi & Voice Activated
+Smarter FridgeCam - Smart Fridge Camera 
+with Wi-Fi & Voice Activated
+smarter.am
+71
+
+
+=== PAGE 72 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen: 
+Beispiel Amazon Dash Button
+Quelle amazon.de
+Das Angebot wurde 2019 von Gerichten 
+sowohl in den USA als auch in D für 
+unzulässig erklärt
+72
+
+
+=== PAGE 73 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+z.B. Leuchtmittel: Lichtinfrastruktur als Träger für Gebäudedigitalisierung
+• Space & Desk Management: Die Daten liefern Ihnen wichtige Informationen darüber, wie Sie Ihre 
+Raumplanung effizienter gestalten können
+• Proximity Marketing: Kundenerlebnis wird zum Schlüsselfaktor im modernen Retail-Geschäft
+• Remote Monitoring and Energy Management: Unsere Lichtmanagementsysteme schaffen in 
+vielen Fällen die Grundlage für unser digitales Serviceangebot – zum Beispiel als Datenlieferant zur 
+Optimierung Ihres Gebäudes
+• Ambient Sensing: Licht bietet die perfekte Infrastruktur für Sensoren, um Informationen zu 
+Lufttemperatur sowie CO2- und VOC-Werte zu messen
+zumtobel.com, 2024 
+73
+
+
+=== PAGE 74 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+ComfyLight*: Das smarte Leuchtmittel
+* Das Schweizer Startup musste vor allem aufgrund von 
+Lieferengpässen und fehlendem Investment 2018 eingestellt 
+werden (munich-startup.de/34969/comfylight-insolvent/)
+74
+
+
+=== PAGE 75 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+LEDCity AG, Zürich, gegründet 2017
+Kernidee: LED Leuchtmittel + Sensoren = intelligente Lösung
+«NOMUS bietet eine All-in-One-Lösung: Wir liefern die passende 
+Hard- und Software, die intelligente Algorithmen und unsere 
+einzigartigen Funktionen wie echte Schwarmintelligenz, 
+Tageslichtsensorik oder Fernkonfiguration und -kontrolle 
+beinhalten. Neben der tatsächlich bedarfsgerechten 
+Beleuchtung, der sehr einfachen Installation und Wartung und 
+den enormen Einsparmöglichkeiten beim Stromverbrauch
+wird es in Zukunft auch möglich sein, auf Basis der gesammelten 
+Daten ganze Sicherheitssysteme zu ersetzen, Lüftungsanlagen 
+zu optimieren etc.»
+NOMUS Sensor Node DALI
+NOMUS Röhren
+75
+
+
+=== PAGE 76 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+“Jacquard
+ by Google weaves new digital 
+experiences into the things you love, wear, and 
+use every day to give you the power to do more 
+and be more.”
+“Jacquard takes ordinary, familiar objects and 
+enhances them with new digital abilities and 
+experiences, while remaining true to their original 
+purpose - like being your favorite jacket, backpack 
+or a pair of shoes that you love to wear.” 
+Quellen: blog.google, 2019, Poupyrev et al., 2016
+76
+
+
+=== PAGE 77 ===
+DigiBusI FS26
+Erweiterung physischer Produkte mit digitalen Funktionen
+Jacquar by Google: Die smarte Jeansjacke
+Jacke steuert Smartphone: Über Ärmel und 
+Manschette lässt sich ein gekoppeltes 
+Smartphone bedienen.
+In den Stoff der "Commuter
+Trucker"- Jeansjacke sind leit-
+fähige Fäden eingewebt. Die 
+Elektronik steckt in der Man-
+schette
+Bildquelle: Project Jacquard/ Google
+[heise.de, 13.3.2017]
+77
+
+
+=== PAGE 78 ===
+DigiBusI FS26
+Jacquard
+by Google 
+youtu.be/NCND4uInnfw?si=MP-Y8Pr6HfxdPyNy
+78
+
+
+=== PAGE 79 ===
+DigiBusI FS26
+Konzeptionelle Elemente von Digitally Charged Products 
+(1) “hybridity” (i.e., the mere combination of digital and physical components)
+(2) smartness
+(3) connectivity
+(4) servitization and 
+(5) digitized product ecosystems.
+Novales et al., 2016
+79
+
+
+=== PAGE 80 ===
+DigiBusI FS26
+Konzeptionelle Elemente von Digitally Charged Products 
+• Hybridity
+•
+IT components get embedded in physical products
+•
+we refer to “hybridity” as the product’s quality of combining both digital and physical components. 
+• Smartness
+•
+product smartness comprises “seven characteristics, including autonomy, adaptability, reactivity, multifunctionality, ability to 
+cooperate, humanlike interaction, and personality.”
+• Connectivity
+•
+… refers to the product’s ability to communicate with other systems. Connected products are able to collect data from their 
+environment and exchange data via a network 
+• Servitization
+•
+… refers to service offerings integrated in manufacturers’, enabled by the digital components of the product
+• Digitized product ecosystems
+•
+… refers to a network of interacting actors in which individuals and organizations connect with each other to combine often 
+complementary products and services to enhance the overall value offering. 
+Novales et al., 2016
+80
+
+
+=== PAGE 81 ===
+2.3 Produkte und 
+Services
+(3) Neue Services
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 82 ===
+DigiBusI FS26
+Neue Services: IFTTT
+“IFTTT gives you creative control over the products and apps you love.”
+“Recipes are simple connections between products and apps. There are two 
+types of Recipes: DO Recipes and IF Recipes.”
+ifttt.com
+82
+
+
+=== PAGE 83 ===
+DigiBusI FS26
+«BMW steuert via IFTTT das Smart Home»
+www.heise.de/newsticker/meldung/BMW-steuert-via-IFTTT-das-Smart-Home-3085257.html
+83
+
+
+=== PAGE 84 ===
+DigiBusI FS26
+IFTTT Beispiele
+ifttt.com
+84
+
+
+=== PAGE 85 ===
+DigiBusI FS26
+Neue Services: Mobility as a Service (MaaS)
+“The broad definition of MaaS is a product that 
+enables users to buy access to a range of mobility 
+services including public transport and commercial 
+services such as car hire or taxi.”
+(Pangbourne et al., 2020)
+Mobility as a Service (MaaS) ist ein Mobilitäts-
+konzept, das verschiedene Transportmittel in 
+einer einzigen Plattform integriert. 
+Diese Plattform ermöglicht es Nutzern, ihre 
+Reisen nahtlos zu planen, buchen und bezahlen.
+85
+
+
+=== PAGE 86 ===
+DigiBusI FS26
+The ecosystem of MaaS
+86
+
+
+=== PAGE 87 ===
+DigiBusI FS26
+Neue Services: LPaaS - Logistic Process as a Service
+Prozessunterstützung in der Logistik heute
+87
+
+
+=== PAGE 88 ===
+DigiBusI FS26
+Neue Services: LPaaS - Logistic Process as a Servive
+[Fraunhofer: Innovationscluster «Cloud Computing für Logistik», 2012]
+88
+
+
+=== PAGE 89 ===
+DigiBusI FS26
+Die Vision der Logistics Mall
+[Fraunhofer ISST]
+89
+
+
+=== PAGE 90 ===
+DigiBusI FS26
+Prozesse in der Logistics Mall werden mandantenspezifisch 
+modelliert und initialisiert 
+[Fraunhofer, 2016]
+90
+
+
+=== PAGE 91 ===
+DigiBusI FS26
+Die Logistics Mall Business Objekte verbinden nicht nur 
+Anwendungen, sondern auch Technik und Fachlichkeit
+[Fraunhofer, 2016]
+91
+
+
+=== PAGE 92 ===
+DigiBusI FS26
+Die Logistics Mall Business Objekte verbinden nicht nur 
+Anwendungen, sondern auch Technik und Fachlichkeit
+[Fraunhofer, 2016]
+92
+
+
+=== PAGE 93 ===
+DigiBusI FS26
+Logistics Mall
+mmp.logistics-mall.com
+93
+
+
+=== PAGE 94 ===
+DigiBusI FS26
+LPaaS: Case LEBO
+www.logistics-mall.com/lebo
+94
+
+
+=== PAGE 95 ===
+2.4 Infrastrukturen 
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 96 ===
+DigiBusI FS26
+Infrastrukturen
+• Technische Infrastrukturen
+•
+Netzwerke, Endgeräte, etc.
+• Marktdienste
+•
+Elektronische Produktkataloge
+•
+Contracting Dienste
+•
+Abwicklungsdienste (Zahlung, Logistik)
+•
+Vertrauensdienste (z.B. Gütesiegel)
+•
+Zertifizierungsdienste
+•
+Komplexe Services
+−z.B. LPaaS - Logistic Process as a Servive, MaaS - Mobility as a Service
+• (Markt-) Plattformen
+•
+z.B. eBay, Ricardo, Galaxus, Brack, Amazon, Zalando, …
+Marktplattform als wichtige 
+Infrastruktur zum Aufbau von Märkten
+(Bildquelle)
+96
+
+
+=== PAGE 97 ===
+DigiBusI FS26
+Digitale Transformation in 4 Kernbereichen
+➔ Vier Dimensionen der Digital Economy
+97
+
+
+=== PAGE 98 ===
+DigiBusI FS26
+98
+
+
+=== PAGE 99 ===
+Inhalte - Ausblick
+1. Ausgangslage und Grundlagen des Digital Business
+2. Die Digitale Transformation - Beispiele aus ausgewählten Branchen
+3. Grundlagen der digitalen Wertschöpfung: Transformation zur Digital Economy 
+– Charakteristika der Digital Economy im Überblick
+4. Digitale Ökosystemen und Plattformen 
+DigiBusI FS26
+
+
+
+99

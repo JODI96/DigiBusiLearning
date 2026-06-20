@@ -1,0 +1,927 @@
+
+
+=== PAGE 1 ===
+1. Aktuelle Entwicklungen im 
+Digital Business
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+DigiBusI FS2026
+Hans-Dieter Zimmermann  
+
+
+=== PAGE 2 ===
+DigiBusI FS26
+Agenda
+1. Aktuelle Entwicklungen im Digital Business
+1.1 Digitalisierung: Ausgangslage
+1.2 Beispiel Detailhandel
+1.3 Beispiel Digital Banking
+1.4 Industrie 4.0
+2
+
+
+=== PAGE 3 ===
+DigiBusI FS26
+3
+Welche Aspekte charakterisieren für mich den Begriff 
+'Digital Business?'
+➢Padlet: 
+padlet.com/hansdieterzimmermann/
+DigitalBusiness 
+
+
+=== PAGE 4 ===
+Aktuelle Entwicklungen 
+im Digital Business
+1.1 Digitalisierung: Ausgangslage
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 5 ===
+DigiBusI FS26
+5
+Digital Business nach Kollmann
+• „Digital Business“ ist die Nutzung der Informationstechnologien für die 
+Vorbereitung (Informationsphase), die Verhandlung (Kommunikationsphase) 
+sowie die Durchführung (Transaktionsphase) von Geschäftsprozessen 
+zwischen ökonomischen Partnern über innovative Kommunikationsnetzwerke 
+(theoretische Sichtweise).
+• „Digital Business“ ist die Nutzung von innovativen Informationstechnologien, um 
+über den virtuellen Kontakt etwas zu verkaufen, Informationen anzubieten bzw. 
+auszutauschen, dem Kunden eine umfassende Betreuung zu bieten und einen 
+individuellen Kontakt mit den Marktteilnehmern zu ermöglichen 
+(praxisorientierte Sichtweise). 
+Kollmann 2022, 65
+
+
+=== PAGE 6 ===
+DigiBusI FS26
+6
+Digital Commerce nach Kollmann
+«Mit dem Begriff „Digital Commerce“ wird die Nutzung von stationären 
+Computer-Endgeräten als Informationstechnologie bezeichnet, um über 
+Informations-, Kommunikations- und Transaktionsprozesse zwischen den 
+Netzteilnehmern reale oder digitale Waren und Dienstleistungen anzubieten 
+und abzusetzen, wobei der tatsächliche Verkauf im Mittelpunkt steht.»
+Kollmann 2022, 26
+
+
+=== PAGE 7 ===
+DigiBusI FS26
+7
+Mobile Commerce nach Kollmann
+«Digitale Transaktionen können nicht mehr nur über stationäre Datennetzwerke, 
+zuhause oder am Arbeitsplatz, sondern „jederzeit“ und „überall“ mit Hilfe des 
+ohnehin ständigen Begleiters Mobiltelefon bzw. Smartphone resp. anderer 
+mobiler Endgeräte … abgewickelt werden»
+Kollmann 2022, 26
+
+
+=== PAGE 8 ===
+… aber was bedeutet Digitalisierung eigentlich?
+• Wertschöpfung durch Überschreiten von Grenzen
+➢
+Realisierung neuer Potentiale jenseits des Bekannten
+• Wertschöpfung im Bereich des Kerngeschäfts
+➢Produkte und Dienstleistungen
+➢Prozesse (intern und zwischenbetrieblich)
+➢Integration von Kunden, Lieferanten, …
+➢Kundenfokussierung
+➢Proaktive Entscheidungsfindung 
+• … erfordert grundlegende Fähigkeiten
+•
+Digitales Denken/ Mindset
+•
+Adäquate System- und  Daten-Architektur
+DigiBusI FS26
+8
+(In Anlehung an: McKinsey: what ‘digital’ really means, (2015)
+
+
+=== PAGE 9 ===
+… was bedeutet digital eigentlich?
+DigiBusI FS26
+9
+(In Anlehung an: McKinsey: what ‘digital’ really means, (2015)
+
+
+=== PAGE 10 ===
+Treiber der Digitalisierung
+[Roland Berger, 2016, 20]
+DigiBusI FS26
+10
+
+
+=== PAGE 11 ===
+Digitalisierung – 
+ein Paradigmenwechsel im Bereich der Produktion
+[David Siepmann, 2016, 20]
+DigiBusI FS26
+11
+
+
+=== PAGE 12 ===
+Aktuelle Entwicklungen 
+im Digital Business
+1.2 Beispiel Detailhandel
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 13 ===
+Strukturwandel im Detailhandel: Schweiz
+(Quelle: NZZ Online)
+DIBU HS25
+Welche aktuellen 
+Entwicklungen in der 
+Schweiz kennen Sie? 
+13
+(Quelle: NZZ Online)
+
+
+=== PAGE 14 ===
+DigiBusI FS26
+14
+Onlinehandel in der Schweiz
+Aktuelle Studie von Die Post und HWZ, 2024
+(Die Post & HWZ, 2024)
+
+
+=== PAGE 15 ===
+DigiBusI FS26
+15
+Die umsatzstärksten B2C-Onlineshops der Schweiz – 2024
+blog.carpathia.ch, 2024
+
+
+=== PAGE 16 ===
+Onlinehandel in der Schweiz: Food
+carpathia.ch, 2025 
+DigiBusI FS26
+16
+
+
+=== PAGE 17 ===
+DIBU HS25
+17
+Die aktuelle E-Food Landschaft in der Schweiz
+blog.carpathia.ch/2025/06/06/update-2025-zum-schweizer-e-food-und-quick-commerce/
+
+
+=== PAGE 18 ===
+DigiBusI FS26
+18
+Onlinehandel 
+in der Schweiz
+(Die Post & HWZ, 2024)
+
+
+=== PAGE 19 ===
+Strukturwandel im 
+Detailhandel: 
+Schweiz
+Retail Marktbericht Schweiz 2022
+DigiBusI FS26
+19
+
+
+=== PAGE 20 ===
+DigiBusI FS26
+Strukturwandel im Detailhandel: Schweiz
+(E-Commerce in der Schweiz, ZHAW, 2021)
+20
+
+
+=== PAGE 21 ===
+DIBU HS25
+21
+Die aktuelle E-Food Landschaft in der Schweiz
+blog.carpathia.ch/2025/06/06/update-2025-zum-schweizer-e-food-und-quick-commerce/
+
+
+=== PAGE 22 ===
+Die Auswirkungen der Digitalisierung – Beispiel Ex Libris
+DigiBusI FS26
+www.nzz.ch/wirtschaft/ex-libris-wollen-im-buchhandel-auf-augenhoehe-mit-amazon-sein-ld.1710708 
+22
+
+
+=== PAGE 23 ===
+DigiBusI FS26
+23
+Die Auswirkungen der Digitalisierung – Beispiel Ex Libris
+„Galaxus übernimmt das Online-Geschäft 
+von Ex Libris
+Die Migros-Gruppe bündelt ihr Online-Angebot 
+für Bücher: Das Buchgeschäft von Ex Libris 
+wird schrittweise auf Galaxus überführt. Die 15 
+Filialen von Ex Libris werden bis Ende Jahr 
+geschlossen. Damit führt die Migros die 
+Transformation vom stationären Buchhändler 
+zum führenden Online-Anbieter konsequent 
+weiter. Kundinnen und Kunden profitieren 
+künftig von einer noch besseren Online-
+Nutzererfahrung.“
+(Migros, 30.1.2026)
+www.tagesanzeiger.ch, 30.1.2026 
+
+
+=== PAGE 24 ===
+Strukturwandel im Detailhandel
+«E-Commerce alleine ist ein «unergiebiges Geschäftsmodell»»
+«Der Einzelhandel stirbt nicht, er erfindet sich gerade neu. Das sagen Marktbeobachter, die 
+mit einer Renaissance der Branche rechnen.» 
+«Vollständige Integration ist gefragt
+«Der Konsument möchte nur wissen, wo er ein qualitativ hochwertiges Produkt finden kann und 
+wann, wie oder wo er dieses erhalten kann», sagt Eric Chemouny vom Beratungsunternehmen 
+Proximis. Ihn interessiere nicht, wie das Einzelhandelsunternehmen hinter der Kulisse organisiert 
+sei, sondern er wolle nur eine konsistente und verlässliche Einkaufserfahrung machen. Letztlich 
+gehe es darum, wie sich ein Einzelhändler besser vermarkten könne und wie sich alles, was mit 
+dem Verkauf von Waren und Dienstleistungen zusammenhänge, digitalisieren lasse. Wie etwas 
+produziert, bewegt, verkauft, erworben und vermarktet werde. Das Thema sei die vollständige 
+Integration von Online, Offline, Technologie, Logistik und Unterhaltung in einer völlig neuen 
+kommerziellen Ära.»
+(NZZ 27.1.2020)
+DigiBusI FS26
+24
+
+
+=== PAGE 25 ===
+DigiBusI FS26
+Strukturwandel im Detailhandel
+«The future? Go OMO»  ➔ Online-Merge-Offline (OMO)
+«The solution? 
+To commit to fully integrating online and offline channels once and for all. 
+To reset the purpose, function and operating model of the retail store itself. 
+And to do this for each individual store at a truly local level.»
+25
+
+
+=== PAGE 26 ===
+DigiBusI FS26
+Online-Merge-Offline (OMO)
+By merging online and offline channels, retailers can improve experiences while 
+optimizing operations
+Accenture, 2021
+26
+
+
+=== PAGE 27 ===
+DIBU HS25
+27
+Vom stationären Händler zum stationären Smart Store
+Knoppe (2022)
+
+
+=== PAGE 28 ===
+DigiBusI FS26
+28
+Das Smart Store Konzept
+Das Smart Store-Konzept beschreibt einen technologisch fortschrittlichen 
+stationären Laden, der digitale Technologien und Datenanalysen nutzt, um den 
+Einkauf für Kunden effizienter, personalisierter und angenehmer zu gestalten. 
+Durch die Integration von Internet of Things (IoT) - Technologien, künstlicher 
+Intelligenz (KI) und Automatisierung wird das Einkaufserlebnis optimiert.
+(Bildquelle)
+
+
+=== PAGE 29 ===
+DigiBusI FS26
+29
+Das Smart Store Konzept – Merkmale:
+1. Personalisierte Einkaufserlebnisse: Mithilfe von Daten, wie Kundenverhalten und Vorlieben, können Smart 
+Stores personalisierte Angebote und Produktempfehlungen in Echtzeit liefern, oft über mobile Apps oder digitale 
+Displays.
+2. Automatisierte Prozesse: Automatisierung spielt eine zentrale Rolle, insbesondere durch self-checkout-
+Systeme, die Warteschlangen vermeiden, sowie durch Bestandsmanagement-Systeme, die automatisch 
+nachbestellen, wenn Produkte zur Neige gehen.
+3. IoT-Technologie: Vernetzte Geräte im Laden, wie intelligente Regale und Sensoren, liefern Echtzeit-Daten über 
+Kundenbewegungen, Produktplatzierung und Bestandsstatus. Diese Daten können dazu beitragen, das 
+Ladendesign und die Produktplatzierung zu optimieren.
+4. Zahlungsmöglichkeiten ohne Kasse: Smart Stores bieten oft kassenlose Zahlungsmethoden, wie die Nutzung 
+von RFID-Technologie oder Gesichts- bzw. Fingerabdruckerkennung. Kunden können ihre Produkte scannen 
+und den Laden verlassen, während die Abrechnung automatisch erfolgt.
+5. Verbesserte Logistik und Bestandsverwaltung: Durch Echtzeit-Tracking des Lagerbestands können Läden 
+sicherstellen, dass immer genügend Produkte verfügbar sind. Automatisierte Nachbestellsysteme helfen, 
+Lieferketten effizienter zu gestalten.
+6. Kundensupport und Interaktionen: In Smart Stores kommen oft Chatbots oder digitale Assistenten zum 
+Einsatz, um Kundenfragen zu beantworten oder sie durch den Laden zu navigieren.
+
+
+=== PAGE 30 ===
+DigiBusI FS26
+30
+Das Smart Store Konzept
+Smart-Store-Technologien richten sich nicht nur an Kunden oder den Checkout-Prozess, sie 
+umfassen vielmehr drei Dimensionen:
+• Erste Dimension „Wer“: Kunde oder Mitarbeiter
+Der Einsatz von IoT-Technologie im Handel sollte kein Selbstzweck sein, sondern in einen konkreten Handlungsimpuls 
+für einen Kunden oder eine Massnahme für einen Mitarbeiter münden.
+• Zweite Dimension „Was“: Front End oder Back End
+Vielfach thematisiert werden Smart-Store-Technologien, die das Front End adressieren, also bspw. Technologien, die 
+auf das Einkaufserlebnis des Kunden abzielen oder kundenseitige Initiativen wie Promotionen oder Marketing als 
+Hintergrund haben. 
+Darüber hinaus finden sich aber auch zahlreiche Anwendungsfälle im Back End oder operativen Umfeld, hier können 
+u.a. operative Prozesse durch vorausschauende Wartung beschleunigt werden, wie bspw. Pfandautomaten, die vor 
+Erreichen des Füllstandes einen Mitarbeiter benachrichtigen, um so Ausfallzeiten zu vermeiden.
+• Dritte Dimension „Wo“: physisch, hybrid, online
+Auch wenn die wesentlichen Smart-Store-Technologien in physischen Filialen zum Einsatz kommen, kann es 
+Verschränkungen der Smart-Store-Technologie in Richtung Online-Kanäle geben, wie bspw. bei einem Click & Collect-
+Szenario in dem der Kunde bei Einfahrt in den Parkplatz durch einen Sensor erkannt wird, ein Mitarbeiter benachrichtigt 
+wird und den Einkauf just-in-time an den Kunden in seinem Fahrzeug ausliefert.
+EHI Whitepaper: Smart Store (2019)
+
+
+=== PAGE 31 ===
+DigiBusI FS26
+Smart Store Index
+(Auf dem Weg zum Smart Store, 2019, 11)
+31
+
+
+=== PAGE 32 ===
+DigiBusI FS26
+Smart Store Index
+Bestandsmanagement: 
+«Eine der grundlegenden Voraussetzungen für die Umsetzung einer Smart-Store-
+Strategie ist eine weitreichende Bestandstransparenz über alle Vertriebskanäle 
+hinweg – online wie offline. Für die Filialen bedeutet dies, dass Omnichannel-Services 
+wie Click & Reserve und Click & Collect oder das Anlegen von Online-Wunschlisten 
+seitens der Kunden automatisiert im Bestandsmanagement der Filialen Berücksichtigung 
+finden. 
+Ein praktisches Beispiel dazu: Wird online eine Click & Reserve ausgelöst, ist es 
+zunächst zwingend erforderlich, dass der Kunde möglichst in Echtzeit die korrekten 
+Filialbestände angezeigt bekommt. In der Filiale muss das Personal entsprechend 
+informiert und die Reservierung in den Filialsystemen vermerkt werden. Der Königsweg 
+ist dann, dass Filialbestände in Echtzeit auf Regaloder Warenträgerebene abgebildet 
+werden. Dies ist zum Beispiel durch den Einsatz sogenannter „Smart Shelves“, mit 
+Sensoren ausgestatteter Regale möglich.»
+(Auf dem Weg zum Smart Store, 2019, 10)
+32
+
+
+=== PAGE 33 ===
+Neue Technologien im Retail: Läden ohne Personal
+«Trend oder Hype? 
+Verkäufer-, kassen- und bargeldlos»
+➢7/24 Selbstbedienungsläden werden eingestellt 
+oder reduziert
+➢Avec Box (HB Zürich): eingestellt
+• Migros Teo: Ausbau, 
+aber auch Schliessung
+➢Amazon Go: eingestellt
+DigiBusI FS26
+33
+www.computerwoche.de, 11.2.2026, 11.2.2026 
+
+
+=== PAGE 34 ===
+DigiBusI FS26
+Neue Technologien im Retail: Migros Teo
+www.migros.ch/de/content/teo 
+34
+
+
+=== PAGE 35 ===
+DigiBusI FS26
+35
+Neue Technologien im Retail: Electronic Shelf Label (ESL)
+Elektronische Preisschilder oder Electronic Shelf Label (ESL) sind eine digitale Form der 
+Regalauszeichnung. Die kleinen elektronischen Displays werden am Regal unter dem 
+Produkt angebracht und zeigen den Preis der Ware an sowie andere wichtige 
+Produktinformationen
+(Quelle Migros)
+
+
+=== PAGE 36 ===
+DigiBusI FS26
+36
+
+
+=== PAGE 37 ===
+DigiBusI FS26
+37
+Neue Technologien im Retail:
+Der invisible Checkout Prozess von Post Finance
+→ Detaillierte Infos
+youtu.be/aNBdvdWzR_k?si=PHrZvHfBKKGXPCl2 
+
+
+=== PAGE 38 ===
+DigiBusI FS26
+38
+«Acht Mega-Trends für Shops in Zeiten der Agenten-Dämmerung»
+ibusiness.de, 11.2.2026 
+
+
+=== PAGE 39 ===
+DigiBusI FS26
+39
+«Acht Mega-Trends für Shops in Zeiten der Agenten-Dämmerung»
+• Operative Exzellenz statt Marketingwachstum
+•
+Status: Operative Exzellenz ist keine Differenzierung mehr, sondern Überlebensbedingung.
+•
+Fokus: Automatisierte Prozesse, saubere Produktdaten, integrierte Systemlandschaften ohne Medienbrüche.
+•
+Ziel: Beherrschung von Kosten, Geschwindigkeit und Sortimentstiefe.
+• Fragmentierte Customer Journeys
+•
+Realität: Kaufentscheidungen fallen über viele parallele Touchpoints (Social Media, Messenger, KI-Systeme, 
+Marktplätze).
+•
+Herausforderung: Händler verlieren die Kontrolle über den „Einstiegspunkt“.
+•
+Lösung: Angebote müssen in vernetzten Ökosystemen sichtbar und anschlussfähig sein.
+• Agentic Commerce & KI-Autonomie
+•
+Evolution: KI entwickelt sich vom Hilfsmittel zum aktiven Akteur (Käufer).
+•
+Funktion: Autonome Agenten suchen, vergleichen und kaufen eigenständig.
+•
+ IT-Anforderung: Systeme müssen „API-first“ und „headless“ sein, um auch für Maschinen verkaufsfähig zu 
+sein.
+ibusiness.de, 11.2.2026 
+
+
+=== PAGE 40 ===
+DigiBusI FS26
+40
+«Acht Mega-Trends für Shops in Zeiten der Agenten-Dämmerung»
+• Kontextuelle Hyper-Personalisierung
+• Wandel: Weg von starren Segmenten hin zu Situations- und Kontext-Relevanz.
+• Technologie: Integration von LLMs für dialogische Einkaufserlebnisse in natürlicher Sprache.
+• Erwartung: Nutzer wollen mit Shops „sprechen“ wie mit ChatGPT.
+• Frictionless Checkout & Payment
+• Payment: Bezahlen rückt in den Hintergrund (Wallets, One-Click, Account-to-Account).
+• Smart Refunds: KI entscheidet automatisch über die Wirtschaftlichkeit von Retouren.
+• Ziel: Maximale Reduktion von Reibungsverlusten für spontane Käufe („Treatonomics“).
+• Service & Experience als Differenzierung
+• Markt: Der Preiswettbewerb gegen Marktplatz-Giganten ist verloren.
+• USP: Differenzierung erfolgt über Empathie, proaktiven Service und Markenerlebnis.
+• Touchpoints: Auch physische Aspekte wie die Versandverpackung werden zum wichtigen 
+Kommunikationskanal.
+ibusiness.de, 11.2.2026 
+
+
+=== PAGE 41 ===
+DigiBusI FS26
+41
+«Acht Mega-Trends für Shops in Zeiten der Agenten-Dämmerung»
+• Internationalisierung & Systemkomplexität
+•
+Wachstum: Cross-Border-Handel nimmt zu, erhöht aber die Komplexität (Zoll, Compliance, Betrugsprävention).
+•
+Unified Commerce: Notwendigkeit der Verschmelzung von Online- und Offline-Kanälen.
+•
+Basis: Stabile Infrastruktur und integrierte Datenlandschaften sind wichtiger als Marketing-Stunts.
+• Push Economy & Antizipatives Shopping
+•
+Paradigmenwechsel: Von der „Pull-Logik“ (Suche) zur „Push-Logik“ (Vorschlag).
+•
+Mechanik: Intelligente Systeme erkennen Bedürfnisse bevor der Kunde sucht.
+•
+Strategie: Kontextuelle Discovery statt Warten auf Suchanfragen.
+• Zusammenfassung aus Sicht der Händler
+•
+Technik vor Marketing: Wer seine Daten und Prozesse nicht im Griff hat, verliert – egal wie hoch das Werbebudget 
+ist.
+•
+Maschinen als Kunden: Shops müssen technisch darauf vorbereitet sein, dass KI-Agenten die Einkäufe tätigen 
+(API-Readiness).
+•
+Lücke in der Anonymität füllen: Wenn alles automatisiert ist, wird echter, empathischer Service zum einzigen echten 
+Alleinstellungsmerkmal.
+ibusiness.de, 11.2.2026 
+
+
+=== PAGE 42 ===
+Aktuelle Entwicklungen 
+im Digital Business
+1.3 Beispiel Digital Banking
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 43 ===
+DigiBusI FS26
+Die Auswirkungen der Digitalisierung – Digital Banking
+«Banking is necessary; banks are not»
+Bill Gates, 1994
+43
+
+
+=== PAGE 44 ===
+Die Auswirkungen der Digitalisierung – Digital Banking
+17.3.2016
+DigiBusI FS26
+44
+
+
+=== PAGE 45 ===
+Die Auswirkungen der Digitalisierung – Digital Banking
+Neues Zweigstellenkonzept von Valiant: Beratung per Video
+www.valiant.ch
+DigiBusI FS26
+45
+
+
+=== PAGE 46 ===
+Die Auswirkungen der Digitalisierung – Digital Banking: 
+Neobanken erobern die Schweiz
+DigiBusI FS26
+46
+www.cler.ch/de/info/zak 
+
+
+=== PAGE 47 ===
+DigiBusI FS26
+47
+Neo Banken: Banking auf dem Smartphone
+• Rein digitale Finanzinstitute ohne physische Filialen.
+• Mobile-First: Steuerung aller Finanzen ausschliesslich via App.
+Merkmal
+Neobank
+Traditionelle Bank
+Filialen
+Keine (rein digital)
+Vorhanden (persönliche Beratung)
+Gebühren
+Meist sehr niedrig oder null
+Oft Kontoführungsgebühren
+Innovation
+Sehr schnell 
+(Krypto, P2P-Zahlungen)
+Eher konservativ / langsamer
+Bargeld
+Über Partner oder Automaten
+Eigene Infrastruktur
+Vertrauen
+Technisch fokussiert
+Langjährige Historie & persönlicher 
+Kontakt
+
+
+=== PAGE 48 ===
+Die Auswirkungen der Digitalisierung – Digital Banking: 
+Robo Advisory
+The digitalization of financial advisory services towards digital platform
+“Robo-advisors are digital 
+platforms comprising 
+interactive and intelligent 
+user assistance components 
+that use information 
+technology to guide 
+customers through an 
+automated (investment) 
+advisory process”
+Jung et al. (2018) 
+DigiBusI FS26
+48
+
+
+=== PAGE 49 ===
+Evolution of the digitization of the financial services industry
+Puschmann (2017) 
+DigiBusI FS26
+49
+
+
+=== PAGE 50 ===
+Online-Hypothekarmarkt Schweiz (2022)
+hslu.ch/retailbanking/der-online-hypothekarmarkt-schweiz-waechst-weiter-aber-langsamer/ 
+DigiBusI FS26
+50
+
+
+=== PAGE 51 ===
+DigiBusI FS26
+51
+Online-Hypothekarmarkt Schweiz
+«Im Jahr 2024 wurden über Online-Plattformen Kredite im Umfang von 21,4 Milliarden Franken 
+vermittelt – ein Rekordwert für das Schweizer Marketplace Lending. […]
+hslu.ch, 9.7.2025 
+Online-Hypothekarkredite: Rekordjahr 
+2024 
+Im Jahr 2024 erreichte der Online-
+Hypothekenvermittlungsmarkt mit rund 7 
+Milliarden Franken ein Rekordvolumen. 
+Die meisten Plattformen konnten ihr 
+jährliches Volumen deutlich steigern – 
+trotz interner Umstrukturierungen, etwa 
+bei MoneyPark im Zuge der Integration 
+durch Helvetia. Insgesamt wuchs der 
+Markt um 40  Prozent.»
+
+
+=== PAGE 52 ===
+DigiBusI FS26
+52
+Open Banking 
+• “Nach dem Open-Banking-Konzept können Endkunden ihre persönlichen 
+Finanzdaten über offene Schnittstellen verschiedenen Banken bzw. 
+Finanzdienstleistern oder FinTech-Unternehmen zugänglich zu machen. 
+• Grundlagen von Open Banking bilden technische Schnittstellen (API, SOA) 
+sowie regulatorische Vorgaben (PSD 2). 
+• Open Banking erleichtert die Bildung digitaler Ökosysteme und reduziert die 
+Eintrittsbarrieren für Startup- und Nichtbank-Unternehmen (FinTech, Banking-
+Innovation).”
+gabler-banklexikon.de
+
+
+=== PAGE 53 ===
+DIBU HS25
+53
+Open Banking – Sicht der Schweizerischen 
+Bankiervereinigung 
+„Die Schweizerische Bankiervereinigung definiert Open Banking als Geschäftsmodell, das auf 
+dem standardisierten und gesicherten Austausch von Daten zwischen der Bank und vertrauens-
+würdigen Drittanbietern basiert. Drittanbieter können auch andere Finanzdienstleister sein.
+• «Standardisiert»: Die offene Standardisierung von Schnittstellen stellt eine Voraussetzung für 
+das reibungslose Andocken von Drittparteien und den fehlerfreien Austausch von Daten dar. Die 
+Standardisierung der Schnittstellen sollte soweit wie möglich auf im Markt anerkannten 
+Standards beruhen.
+• «Gesichert»: Die Gewährleistung von Datenvertraulichkeit und -sicherheit erfordert 
+technologische Sicherungsmassnahmen.
+• «Vertrauenswürdig»: Die Sicherstellung der Systemintegrität erfordert, dass nur Drittparteien 
+Zugang zur Schnittstelle erhalten, die gewissen Qualitätskriterien – insbesondere höchste 
+technische Anforderungen – erfüllen. Den Entscheid zum Austausch seiner Daten fällt immer 
+der Kunde. Die Bank positioniert sich dabei durch ein passendes Angebot von Drittanbietern als 
+vertrauenswürdiger Partner und schützt die Interessen ihrer Kunden.“
+swissbanking.ch
+
+
+=== PAGE 54 ===
+DigiBusI FS26
+Open Banking – aus externer Sicht 
+•  «Open Banking bedeutet eine signifikante Veränderung mit dem Umgang der 
+Assets wie Kundenzugang, (Transaktions-) Daten und Vertriebsschnittstellen. 
+• Der offene Zugang zu Kunden- und Transaktionsdaten für dritte Parteien läutet 
+einen unaufhaltsamen, fundamentalen Umbruch ein, der etablierte Banking-
+Geschäftsmodelle potenziell vor dem Aus stehen lässt. 
+• Die Zukunft gehört also denen, die agil, kundenzentriert sowie datenbasiert 
+handeln – und die es schaffen, Services und Produkte zu etablieren, die dem 
+Kunden ein positives und umfassendes Erlebnis bieten.»
+deloitte.com/de/de/pages/financial-services/articles/open-banking.html (2021)
+54
+
+
+=== PAGE 55 ===
+DigiBusI FS26
+55
+Open Banking
+(Platform Banking – BaaS/ API-Banking)
+(Quelle)
+
+
+=== PAGE 56 ===
+Open Banking
+DigiBusI FS26
+56
+
+
+=== PAGE 57 ===
+DigiBusI FS26
+Beispiel: OpenWealth API der SGKB
+SGKB, 2023 
+57
+
+
+=== PAGE 58 ===
+Der Fintech-Sektor – sechs verschiedene Kategorien
+• Datenanalyse: Auf Algorithmen basierende Auswertung und Veredelung von Daten
+• Bankinfrastruktur: Neue Software und Tools für Banken. 
+• Blockchain: Technologie zur dezentralisierten Speicherung von vergangenen Transaktionen. 
+• Einzahlen & Ausleihen: Crowdfunding, alternative Finanzierungs-möglichkeiten mithilfe einer 
+grossen Anzahl von Geldgebern. 
+• Vermögensverwaltung: RoboAdvising; digitale Unterstützung für Anleger und Investoren. 
+• Zahlungsverkehr: Neue bargeldlose Zahlungsmethoden
+NZZ 27.6.2016 / IFZ
+DigiBusI FS26
+58
+
+
+=== PAGE 59 ===
+DigiBusI FS26
+59
+390+ FinTech Startups in der Schweiz (März 2025)
+fintechmap.ch 
+Interactive Map
+
+
+=== PAGE 60 ===
+DigiBusI FS26
+60
+«Ai is expected to 
+reshape banking 
+functions and consumer 
+behaviour» 
+«More than half of 
+consumers now use gen AI 
+tools, and they are eager for 
+banks to offer such tools as 
+well. Nearly all say they 
+would eventually switch to 
+another provider if their 
+current bank didn’t keep up 
+with this technological shift.»
+mckinsey.com, 2025 
+
+
+=== PAGE 61 ===
+Aktuelle Entwicklungen 
+im Digital Business
+1.4 Industrie 4.0
+Departement Wirtschaft / Institut für Informations- und Prozessmanagement
+
+
+=== PAGE 62 ===
+DIBU HS25
+62
+Industrie 4.0 – Versuch einer Definition
+«Industrie 4.0 bezeichnet die intelligente Vernetzung von Maschinen und Abläufen in der 
+Industrie mit Hilfe von Informations- und Kommunikations-technologie. 
+Für Unternehmen gibt es viele Möglichkeiten, intelligente Vernetzung zu nutzen. 
+Zu den Möglichkeiten zählen beispielsweise:
+• Flexible Produktion 
+• Wandelbare Fabrik
+• Kundenzentrierte Lösungen
+• Optimierte Logistik
+• Einsatz von Daten
+• Ressourcenschonende Kreislaufwirtschaft»
+plattform-i40.de
+
+
+=== PAGE 63 ===
+Industrie 4.0 – Versuch einer Definition
+«Industrie 4.0 umfasst die Vernetzung aller menschlichen und maschinellen 
+Akteure über die komplette Wertschöpfungskette sowie die Digitalisierung und 
+Echtzeitauswertung aller hierfür relevanten Informationen, mit dem Ziel die 
+Prozesse der Wertschöpfung transparenter und effizienter zu gestalten, um mit 
+intelligenten Produkten und Dienstleistungen den Kundennutzen zu optimieren.»
+(Roth 2014, S. 6)
+DigiBusI FS26
+63
+
+
+=== PAGE 64 ===
+DigiBusI FS26
+Industrie 4.0 – Versuch einer Definition
+«Die vierte industrielle Revolution, die aktuell mit dem Schlagwort Industrie 4.0 
+bezeichnet wird, basiert auf digitalen industriellen Technologien, insbesondere auf 
+Cyber-physischen Systemen (CPS) und dem Internet der Dinge und Dienste (IoT). 
+Der Begriff Industrie 4.0 wurde von einem Projekt im Rahmen der High-Tech-Strategie 
+des Bundesministeriums für Wirtschaft und Energie (BMWi) geprägt. 
+Unternehmen vernetzen zunehmend ihre Fertigungsmaschinen, Lagersysteme und 
+weiteren Betriebsmittel als Cyber-physische Systeme (CPS), so dass diese digitalisierten 
+oder intelligenten Objekte eigenständig Informationen austauschen, Aktionen auslösen 
+und sich selbstständig dezentral steuern. 
+Dabei handelt es sich um einen Paradigmenwechsel: Fertigungsmaschinen sind nicht 
+nur auf die Ver- oder Bearbeitung von Werkstücken und Stoffen reduziert. Vielmehr 
+kommunizieren die Werkstücke mit der Fertigungsmaschine, um dezentral die 
+automatisierten Fertigungsprozesse zu steuern.»
+Appelfeller, W., & Feldmann, C. (2018), 112
+64
+
+
+=== PAGE 65 ===
+Komponenten der Industrie 4.0
+[David Siepmann, 2016, 22]
+DigiBusI FS26
+65
+
+
+=== PAGE 66 ===
+Ubiquitous Computing: Mark Weisers Vision (1991)
+… wird wahr:
+➢Cyber-Physikalische
+Systeme
+➢Industrie 4.0
+➢Paradigmen-
+wechsel in der 
+Produktion
+[Fleisch 2003]
+DigiBusI FS26
+66
+
+
+=== PAGE 67 ===
+Industrie 4.0 und die Smart Factory als Teil des Internets der 
+Dinge und Dienste
+(Acatech 2013)
+DigiBusI FS26
+67
+
+
+=== PAGE 68 ===
+Komponenten der Industrie 4.0
+[David Siepmann, 2016, 22]
+DigiBusI FS26
+68
+
+
+=== PAGE 69 ===
+Komponenten 
+der Industrie 4.0
+[David Siepmann, 2016, 22]
+DigiBusI FS26
+69
+
+
+=== PAGE 70 ===
+DigiBusI FS26
+70
+“Leitfaden Industrie 4.0” 
+des VDMA*
+• „Mit dem "Leitfaden Industrie 4.0" 
+gibt der VDMA den deutschen 
+Maschinen- und Anlagenbauern 
+ein Werkzeug an die Hand, das 
+sie bei der Entwicklung eigener 
+Industrie-4.0-Umsetzungen und 
+Geschäftsmodelle unterstützt.“
+* Verband Deutscher Maschinen- und Anlagenbau
+
+
+=== PAGE 71 ===
+DigiBusI FS26
+71
+“Leitfaden Industrie 4.0” 
+des VDMA*
+* Verband Deutscher Maschinen- und Anlagenbau
+
+
+=== PAGE 72 ===
+DigiBusI FS26
+Industrie 4.0 – Smart Factory
+«In einer sogenannten Smart Factory werden die oben beschriebenen Konzepte der Industrie 4.0 
+umgesetzt. 
+Der Begriff Smart Factory (intelligente Fabrik) bezeichnet eine Fertigung, bei der sich Fertigungs-
+maschinen und interne Logistik dezentral selbst steuern, indem Maschinen beziehungsweise 
+Roboter, Produkte, Werkstücke und Mitarbeiter miteinander digital kommunizieren. 
+Intelligente Produkte oder Bauteile sind eindeutig identifizierbar, jederzeit lokalisierbar und 
+steuern sich gegebenenfalls autonom durch das Produktionssystem. 
+Im Kern handelt es sich um selbststeuernde Prozesse, bei denen die Werkstücke ihre 
+fertigungsrelevanten Informationen (aktueller Bearbeitungsstatus, Arbeitsgänge je Maschine, 
+alternative Wege zum Zielzustand etc.) mit sich oder auf einem begleitenden Werkstück-Träger 
+führen. Anhand dieser Informationen steuert sich das Werkstück (Produkt) autonom durch die 
+einzelnen Bearbeitungsstufen des Produktionssystems. 
+Das Konzept der Smart Factory geht weit über die traditionelle Automatisierung, bei der etwa ein 
+Produktionsplanungs- und Steuerungssystem (PPS) mit der SPS (speicherprogrammierbare 
+Steuerung) einer Fertigungsmaschine kommuniziert, hinaus.»
+Appelfeller, W., & Feldmann, C. (2018), 112
+72
+
+
+=== PAGE 73 ===
+DigiBusI FS26
+Ableitung von Anforderungen an Maschinen und Robotern im
+Rahmen von Industrie 4.0 bzw. einer Smart Factory
+Appelfeller, W., & Feldmann, C. (2018), 111
+73
+
+
+=== PAGE 74 ===
+DigiBusI FS26
+Bereiche und Elemente einer Smart Factory
+(Fraunhofer, 2020)
+74
+
+
+=== PAGE 75 ===
+DigiBusI FS26
+Kernelemente der Industrie 4.0 bzw. einer Smart Factory 
+• die Vernetzung von Maschinen, Bauteilen und Mitarbeitern, 
+• die Automatisierung und Autonomisierung von Prozessen und Systemen, 
+• die durchgängige Informationstransparenz und Entscheidungsunterstützung 
+durch Assistenzsysteme.
+Appelfeller, W., & Feldmann, C. (2018), 113
+75
+
+
+=== PAGE 76 ===
+DigiBusI FS26
+76
+Dimensionen der intelligenten Fabrik
+Budde et al., 2022
+
+
+=== PAGE 77 ===
+DigiBusI FS26
+77
+Smart Factory Navigator
+• “The implementation of the various technologies for the smart 
+factory is extremely complex, requires new competencies and 
+necessitates significant investments. 
+• The question is: How can an industrial company successfully 
+manage this transformation? 
+• For this purpose, more than 500 published use cases were 
+screened. These could be categorized into 44 relevant use cases, 
+which we describe in detail in the book. 
+• Our research has also shown that strategy and goal orientation 
+must be at the core of the change. 
+• Furthermore, the combination of employee knowledge and use of 
+technology is central to success.”
+Budde et al., 2022
+
+
+=== PAGE 78 ===
+DigiBusI FS26
+78
